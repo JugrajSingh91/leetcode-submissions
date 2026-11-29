@@ -6,13 +6,13 @@ class Solution {
         PriorityQueue<int[]> minHeap = new PriorityQueue<>((a, b) -> {
             return Integer.compare(a[1], b[1]);
         });
-
+        
         int rooms = 0;
         int max = 0;
         for (int[] interval: intervals) {
             int startTime = interval[0];
             int endTime = interval[1];
-            if (!minHeap.isEmpty() && minHeap.peek()[1] <= startTime) {
+            while (!minHeap.isEmpty() && minHeap.peek()[1] <= startTime) {
                 rooms--;
                 minHeap.poll();
             }
