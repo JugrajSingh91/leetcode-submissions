@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 | [1514-path-with-maximum-probability](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1514-path-with-maximum-probability) |
+| [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -41,12 +42,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0743-network-delay-time](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1514-path-with-maximum-probability) |
+| [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -74,4 +77,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
+## Hash Table
+|  |
+| ------- |
+| [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
+## Simulation
+|  |
+| ------- |
+| [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
 <!---LeetCode Topics End-->
