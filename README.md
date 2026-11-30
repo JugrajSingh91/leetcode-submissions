@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
@@ -76,13 +77,31 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Hash Table
 |  |
 | ------- |
+| [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
 ## Simulation
 |  |
 | ------- |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
+## String
+|  |
+| ------- |
+| [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
