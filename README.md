@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+| [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 | [1514-path-with-maximum-probability](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1514-path-with-maximum-probability) |
@@ -16,12 +17,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [0743-network-delay-time](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0743-network-delay-time) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 | [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [0743-network-delay-time](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0743-network-delay-time) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 | [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
@@ -32,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 ## Two Pointers
 |  |
@@ -77,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Dynamic Programming
 |  |
