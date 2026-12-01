@@ -10,8 +10,8 @@ class Solution {
             String Y = pair.get(0);
             String value = pair.get(1);
             replace.put(Y, value);
-            // find keys
-            for (int i = 0; i +2 < value.length(); i++) {
+            // find keys 
+            for (int i = 0; i < value.length(); i++) {
                 if (value.charAt(i) == '%'){
                     String X = String.valueOf(value.charAt(i+1));
                     adjList.computeIfAbsent(X, k -> new ArrayList<>()).add(Y);
