@@ -12,16 +12,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 | [1514-path-with-maximum-probability](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1514-path-with-maximum-probability) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
+| [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0743-network-delay-time) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
+| [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0743-network-delay-time) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
+| [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 ## Union-Find
 |  |
 | ------- |
@@ -60,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1514-path-with-maximum-probability) |
+| [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 ## Shortest Path
 |  |
 | ------- |
@@ -84,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
+| [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 ## Simulation
 |  |
 | ------- |
@@ -92,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+| [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 ## Trie
 |  |
 | ------- |
@@ -104,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+## Topological Sort
+|  |
+| ------- |
+| [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 <!---LeetCode Topics End-->
