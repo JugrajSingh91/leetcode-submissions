@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+| [0212-word-search-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0212-word-search-ii) |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0212-word-search-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0212-word-search-ii) |
 | [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 ## Two Pointers
@@ -102,11 +104,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+| [0212-word-search-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0212-word-search-ii) |
 | [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 ## Trie
 |  |
 | ------- |
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+| [0212-word-search-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0212-word-search-ii) |
 ## Memoization
 |  |
 | ------- |
@@ -119,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
+## Backtracking
+|  |
+| ------- |
+| [0212-word-search-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0212-word-search-ii) |
 <!---LeetCode Topics End-->
