@@ -1,31 +1,27 @@
 class Solution {
     public int longestSubarray(int[] nums, int limit) {
-        PriorityQueue<int[]> maxHeap = new PriorityQueue<>((a, b) -> {
-            return Integer.compare(b[1], a[1]);
-        });
-        PriorityQueue<int[]> minHeap = new PriorityQueue<>((a, b) -> {
-            return Integer.compare(a[1], b[1]);
-        });
-
-        int l = 0;
+        Deque<Integer> decreasing = new ArrayDeque<>();
+        Deque<Integer> increasing = new ArrayDeque<>();
+        int l = 0; 
         int max = 0;
         for (int r = 0; r < nums.length; r++) {
-            maxHeap.offer(new int[]{r, nums[r]});
-            minHeap.offer(new int[]{r, nums[r]});
-            // lazy delete from both min and max heaps
-            updateHeap(minHeap, l);
-            updateHeap(maxHeap, l);
+            // add curr element to  both dqs
+            int curr = nums[r];
+            while(!decreasing.isEmpty() && decreasing.peekLast() < curr) decreasing.pollLast();
+            decreasing.offerLast(curr);
 
-            while(maxHeap.peek()[1] - minHeap.peek()[1] > limit) {
+            while(!increasing.isEmpty() && increasing.peekLast() > curr) increasing.pollLast();
+            increasing.offerLast(curr);
+
+            // fix window size until diff > limit
+            while(decreasing.peekFirst() - increasing.peekFirst() > limit) {
+                int leftElement = nums[l];
+                if (decreasing.peekFirst() == leftElement) decreasing.pollFirst();
+                if (increasing.peekFirst() == leftElement) increasing.pollFirst();
                 l++;
-                updateHeap(minHeap, l);
-                updateHeap(maxHeap, l);
             }
-            max = Math.max(max, r - l + 1);
+            max = Math.max(max, r-l+1);
         }
         return max;
-    }
-    void updateHeap(PriorityQueue<int[]> q, int l) {
-        while(q.peek()[0] < l) q.poll();
     }
 }
