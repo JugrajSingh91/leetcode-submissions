@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0212-word-search-ii) |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
+| [0518-coin-change-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0518-coin-change-ii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+| [0518-coin-change-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0518-coin-change-ii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Hash Table
 |  |
@@ -149,4 +151,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
