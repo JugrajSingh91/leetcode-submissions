@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0037-sudoku-solver) |
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+| [0359-logger-rate-limiter](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0359-logger-rate-limiter) |
 | [0981-time-based-key-value-store](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
 | [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
@@ -209,5 +210,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0359-logger-rate-limiter](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0359-logger-rate-limiter) |
 | [0981-time-based-key-value-store](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
+## Data Stream
+|  |
+| ------- |
+| [0359-logger-rate-limiter](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0359-logger-rate-limiter) |
 <!---LeetCode Topics End-->
