@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [0518-coin-change-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0518-coin-change-ii) |
+| [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+| [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
 | [2551-put-marbles-in-bags](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2551-put-marbles-in-bags) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0743-network-delay-time](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0743-network-delay-time) |
+| [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1514-path-with-maximum-probability](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1514-path-with-maximum-probability) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
@@ -180,4 +183,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0037-sudoku-solver) |
+## Math
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+## Quickselect
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
