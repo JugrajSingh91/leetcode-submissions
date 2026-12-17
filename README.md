@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [1514-path-with-maximum-probability](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1514-path-with-maximum-probability) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 ## Graph Theory
 |  |
 | ------- |
