@@ -1,19 +1,17 @@
 class KthLargest {
-    List<Integer> scores;
+    PriorityQueue<Integer> scores;
     int k;
     public KthLargest(int k, int[] nums) {
         this.k = k;
-        scores = new ArrayList<>();
-        for (int n: nums) scores.add(n);
-        scores.sort(Collections.reverseOrder());
-        while(scores.size() > k) scores.removeLast();
+        scores = new PriorityQueue<>();
+        for (int n: nums) scores.offer(n);
+        while(scores.size() > k) scores.poll();
     }
     
     public int add(int val) { 
-        scores.add(val);
-        scores.sort(Collections.reverseOrder());
-        if (scores.size() > k) scores.removeLast();
-        return scores.getLast();
+        scores.offer(val);
+        if (scores.size() > k) scores.poll();
+        return scores.peek();
     }
 }
 
