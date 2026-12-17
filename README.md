@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0037-sudoku-solver) |
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
+| [0146-lru-cache](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0146-lru-cache) |
 | [0359-logger-rate-limiter](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0359-logger-rate-limiter) |
 | [0981-time-based-key-value-store](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0146-lru-cache) |
 | [0359-logger-rate-limiter](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0359-logger-rate-limiter) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0981-time-based-key-value-store](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
@@ -235,4 +237,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
