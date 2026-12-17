@@ -3,15 +3,19 @@ class SeatManager {
     // Heap free seats 
     // Heap reserved
     PriorityQueue<Integer> available;
+    int nextSeat = 1;
 
     public SeatManager(int n) {
         available =  new PriorityQueue<>();
-        for (int i = 1; i <= n; i++) available.offer(i); 
+        //for (int i = 1; i <= n; i++) available.offer(i); 
     }
     
     // Fetches the smallest-numbered unreserved seat, reserves it, and returns its number.
     public int reserve() { // guaranteed that at least one free seat is there
-        return available.poll();
+        if (!available.isEmpty()) return available.poll();
+        int ans = nextSeat;
+        nextSeat++;
+        return ans;
     }
     
     // Unreserves the seat with the given seatNumber
