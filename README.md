@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1514-path-with-maximum-probability](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1514-path-with-maximum-probability) |
+| [1845-seat-reservation-manager](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1845-seat-reservation-manager) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
 | [2551-put-marbles-in-bags](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2551-put-marbles-in-bags) |
 ## Prefix Sum
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0359-logger-rate-limiter](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0359-logger-rate-limiter) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0981-time-based-key-value-store](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
+| [1845-seat-reservation-manager](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1845-seat-reservation-manager) |
 ## Data Stream
 |  |
 | ------- |
