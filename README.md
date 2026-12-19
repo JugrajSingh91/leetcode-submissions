@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1514-path-with-maximum-probability](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1514-path-with-maximum-probability) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
 | [2551-put-marbles-in-bags](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2551-put-marbles-in-bags) |
+| [2747-count-zero-request-servers](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
 | [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 ## Depth-First Search
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
 | [2551-put-marbles-in-bags](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2551-put-marbles-in-bags) |
+| [2747-count-zero-request-servers](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0359-logger-rate-limiter](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0359-logger-rate-limiter) |
 | [0981-time-based-key-value-store](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
 | [2402-meeting-rooms-iii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2402-meeting-rooms-iii) |
+| [2747-count-zero-request-servers](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
 | [3481-apply-substitutions](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/3481-apply-substitutions) |
 ## Simulation
 |  |
@@ -164,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+| [2747-count-zero-request-servers](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
 ## Ordered Set
 |  |
 | ------- |
