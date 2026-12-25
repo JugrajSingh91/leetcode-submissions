@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [0518-coin-change-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0518-coin-change-ii) |
+| [0528-random-pick-with-weight](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 | [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1254-number-of-closed-islands](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+| [0528-random-pick-with-weight](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 ## Graph Theory
 |  |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
+| [0528-random-pick-with-weight](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 | [0981-time-based-key-value-store](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Dynamic Programming
@@ -199,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0528-random-pick-with-weight](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 | [0973-k-closest-points-to-origin](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 ## Divide and Conquer
 |  |
@@ -249,4 +253,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0146-lru-cache) |
+## Randomized
+|  |
+| ------- |
+| [0528-random-pick-with-weight](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 <!---LeetCode Topics End-->
