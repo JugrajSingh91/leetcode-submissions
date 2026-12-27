@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0139-word-break) |
 | [0212-word-search-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0212-word-search-ii) |
 | [0253-meeting-rooms-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+| [0281-zigzag-iterator](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0281-zigzag-iterator) |
 | [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [0518-coin-change-ii](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0518-coin-change-ii) |
 | [0528-random-pick-with-weight](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0281-zigzag-iterator](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0281-zigzag-iterator) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 ## Sliding Window
 |  |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0146-lru-cache) |
+| [0281-zigzag-iterator](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0281-zigzag-iterator) |
 | [0359-logger-rate-limiter](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0359-logger-rate-limiter) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0981-time-based-key-value-store](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
@@ -257,4 +260,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0528-random-pick-with-weight](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
+## Iterator
+|  |
+| ------- |
+| [0281-zigzag-iterator](https://github.com/JugrajSingh91/leetcode-submissions/tree/master/0281-zigzag-iterator) |
 <!---LeetCode Topics End-->
